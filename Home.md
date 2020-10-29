@@ -16,4 +16,4 @@ However, it is highly recommended that you make a new branch for your changes, i
 
 The bots will currently be hosted on heroku and used in a test server, until we reach a stable build, use the bot from main, deployed in deploy branch in the py-contributors server.
 Before contributing, checkout [CONTRIBUTING.md](https://github.com/Py-Contributors/py-contributors-Bot/CONTRIBUTING.md)
-For details on aims for the bot and build plans, checkout [Build plans page]()
+For details on aims for the bot and build plans, checkout [Build plans page](https://github.com/Py-Contributors/py-contributors-Bot/wiki/Build-Plans)
